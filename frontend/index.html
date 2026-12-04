@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>KYLP VERO AI — Clip Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">K</span><span>KYLP VERO <b>AI</b></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <a class="nav active" href="#"><span>▣</span> Clip Studio</a>
+      <a class="nav" href="#how"><span>✦</span> How it works</a>
+      <div class="side-bottom">
+        <div class="channel-card">
+          <div class="channel-icon">▶</div>
+          <div><strong>KYLP VERO GAMING</strong><small>YouTube channel</small></div>
+        </div>
+        <a class="channel-link" href="https://youtube.com/@klypverogaming" target="_blank" rel="noreferrer">Visit channel ↗</a>
+        <p class="side-note">Creator workspace preview</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">AI VIDEO WORKSPACE</span><h1>Clip Studio</h1></div>
+        <div class="top-actions"><span class="status-dot"></span><span>Prototype</span><div class="avatar">KV</div></div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <div class="pill"><span>✦</span> YOUR CONTENT. SHORT-FORM READY.</div>
+          <h2>Turn long videos into<br><em>standout moments.</em></h2>
+          <p>Upload a video, choose a moment, and prepare it for Shorts, Reels, and TikTok.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="ring ring-one"></div><div class="ring ring-two"></div><div class="play">▶</div><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+      </section>
+
+      <section class="workspace-grid">
+        <div class="panel upload-panel">
+          <div class="panel-heading"><div><span class="step">01</span><h3>Add your video</h3></div><span class="muted">MP4, MOV, WEBM</span></div>
+          <label class="dropzone" id="dropzone" for="videoFile">
+            <input id="videoFile" type="file" accept="video/*" hidden>
+            <div class="upload-icon">↑</div>
+            <strong>Drop your video here</strong>
+            <span>or <u>browse files</u> from your device</span>
+            <small>Video stays in your browser in this preview</small>
+          </label>
+          <div class="video-wrap hidden" id="videoWrap">
+            <video id="video" controls playsinline></video>
+            <div class="file-meta"><span id="fileName">video.mp4</span><span id="durationLabel">00:00</span></div>
+          </div>
+          <div class="divider"></div>
+          <div class="panel-heading"><div><span class="step">02</span><h3>Find your moment</h3></div><span class="muted">Manual selection</span></div>
+          <div class="time-grid">
+            <label>Start time<input id="startTime" type="text" value="00:00" inputmode="numeric" placeholder="MM:SS"></label>
+            <label>End time<input id="endTime" type="text" value="00:30" inputmode="numeric" placeholder="MM:SS"></label>
+          </div>
+          <div class="range-row"><input id="startRange" type="range" min="0" max="30" value="0"><input id="endRange" type="range" min="1" max="30" value="30"></div>
+          <div class="selection-note" id="selectionNote">Choose a video to set your clip range.</div>
+          <button class="primary-btn" id="previewClip" disabled>Preview selected moment <span>→</span></button>
+        </div>
+
+        <div class="panel settings-panel">
+          <div class="panel-heading"><div><span class="step">03</span><h3>Clip settings</h3></div><span class="muted">Short-form</span></div>
+          <label class="field-label">Output format</label>
+          <div class="format-options">
+            <button class="format active" data-format="9:16"><span class="format-icon vertical"></span><b>9:16</b><small>YouTube Shorts</small></button>
+            <button class="format" data-format="1:1"><span class="format-icon square"></span><b>1:1</b><small>Square</small></button>
+            <button class="format" data-format="16:9"><span class="format-icon wide"></span><b>16:9</b><small>Landscape</small></button>
+          </div>
+          <label class="field-label">Caption style</label>
+          <div class="select-wrap"><select id="captionStyle"><option value="bold">Bold & energetic</option><option value="clean">Clean subtitles</option><option value="minimal">Minimal</option></select><span>⌄</span></div>
+          <label class="toggle-row"><span><b>Auto captions</b><small>Speech-to-text captions (AI setup required)</small></span><input type="checkbox" checked disabled><i></i></label>
+          <label class="toggle-row"><span><b>Find viral moments</b><small>AI highlight detection (AI setup required)</small></span><input type="checkbox" disabled><i></i></label>
+          <div class="notice"><span>✦</span><p><b>AI features are next.</b> This first version sets up the workspace and video selection. Automatic highlight detection, captions, and export need the processing backend.</p></div>
+        </div>
+      </section>
+
+      <section class="bottom-row" id="how">
+        <div class="mini-card"><span class="mini-icon">①</span><div><b>Upload</b><small>Add a video from your device</small></div></div>
+        <div class="mini-card"><span class="mini-icon">②</span><div><b>Select</b><small>Choose the moment to clip</small></div></div>
+        <div class="mini-card"><span class="mini-icon">③</span><div><b>Make it viral</b><small>AI tools will be connected next</small></div></div>
+      </section>
+      <footer>© 2026 KYLP VERO AI <span>Built for creators · <a href="https://youtube.com/@klypverogaming" target="_blank" rel="noreferrer">@klypverogaming</a></span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
